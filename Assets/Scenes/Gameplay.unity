@@ -360,9 +360,9 @@ RectTransform:
   - {fileID: 600517320}
   m_Father: {fileID: 1480334076}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -690, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &93347225
@@ -668,15 +668,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.49371064, g: 1, b: 0.69685143, a: 0.392}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 9152752489228895310, guid: e82a2f85eb539ac46923748ffc72f354, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1750,11 +1750,11 @@ RectTransform:
   - {fileID: 1238267242}
   - {fileID: 1202126738}
   - {fileID: 650745243}
-  m_Father: {fileID: 1480334076}
+  m_Father: {fileID: 1737735699}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -227.23523, y: 66.23926}
+  m_AnchoredPosition: {x: -927.2352, y: 46.239258}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1017381146
@@ -1788,11 +1788,11 @@ RectTransform:
   - {fileID: 1276743321}
   - {fileID: 432110778}
   - {fileID: 1211516591}
-  m_Father: {fileID: 1480334076}
+  m_Father: {fileID: 1737735699}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -227.23523, y: 66.23926}
+  m_AnchoredPosition: {x: -927.2352, y: 46.239258}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1049358514
@@ -3299,9 +3299,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1737735699}
-  - {fileID: 1017381147}
-  - {fileID: 971909824}
-  - {fileID: 1856228970}
   - {fileID: 64585800}
   m_Father: {fileID: 1312538653}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -3618,7 +3615,7 @@ GameObject:
   - component: {fileID: 1737735701}
   - component: {fileID: 1737735700}
   m_Layer: 5
-  m_Name: BackGround
+  m_Name: Traffic_Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3635,12 +3632,15 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1017381147}
+  - {fileID: 971909824}
+  - {fileID: 1856228970}
   m_Father: {fileID: 1480334076}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 700, y: 20}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: 10, y: 20}
   m_SizeDelta: {x: 650, y: 1300}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1737735700
@@ -3712,11 +3712,11 @@ RectTransform:
   - {fileID: 54633705}
   - {fileID: 1049358515}
   - {fileID: 1866792132}
-  m_Father: {fileID: 1480334076}
+  m_Father: {fileID: 1737735699}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -227.23523, y: 66.23926}
+  m_AnchoredPosition: {x: -927.2352, y: 46.239258}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1866792131
