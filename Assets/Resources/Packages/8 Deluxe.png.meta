@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1cb988c38e4160541ab898fa4f52a1c2
+guid: 0da0a9cef77ae3440a4601a101d3877b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5999677153856036969
-    second: sylveon_0
+      213: -2757553286407390982
+    second: 8 Deluxe_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: sylveon_0
+      name: 8 Deluxe_0
       rect:
         serializedVersion: 2
-        x: 78
-        y: 4
-        width: 323
-        height: 275
+        x: 7
+        y: 196
+        width: 888
+        height: 260
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 960ad927592234350800000000000000
-      internalID: 5999677153856036969
+      spriteID: af8f97a65e33bb9d0800000000000000
+      internalID: -2757553286407390982
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      sylveon_0: 5999677153856036969
+      8 Deluxe_0: -2757553286407390982
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
