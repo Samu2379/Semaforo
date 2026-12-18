@@ -25,7 +25,6 @@ public class Open_Panel : MonoBehaviour {
         showButtonManual.SetActive(false);
         showButtonGroup.SetActive(true);
 
-
     }
                    
     public void OpenOptionsPanel() {
